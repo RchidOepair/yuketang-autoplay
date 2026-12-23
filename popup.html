@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>雨课堂连播助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="hd">
+    <span class="dot" id="dot"></span>
+    <b>雨课堂连播助手</b>
+  </div>
+  <div class="card">
+    <div class="st" id="st">读取状态…</div>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="meta" id="meta"></div>
+    <div class="row">
+      <button class="b" id="toggle">暂停自动</button>
+      <button class="b" id="play">立即播放</button>
+    </div>
+    <div class="row">
+      <button class="b" id="next">下一节</button>
+      <button class="b" id="reset">重置</button>
+    </div>
+    <div class="row">
+      <label class="lab" for="spd">倍速</label>
+      <select id="spd">
+        <option value="1">1.0x</option>
+        <option value="1.25">1.25x</option>
+        <option value="1.5">1.5x</option>
+        <option value="2">2.0x</option>
+        <option value="3">3.0x</option>
+      </select>
+      <button class="b" id="diag" style="flex:none;padding:0 10px">复制诊断</button>
+    </div>
+    <div class="tip">
+      在雨课堂培训班页 / 课程学习页生效：自动点“去学习”→ 2 倍速播完本节切下一节 → 整门课学完自动回专题页学下一门 → 当前专题学完自动切下一个专题 → 全部学完自动停下。
+      课程页右下角也有一个小面板，可直接操作。
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
